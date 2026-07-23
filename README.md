@@ -286,7 +286,7 @@ Open your browser and navigate to:
 
 ### 1️⃣ **Admin**
 - **Email:** `iman.fatima@eventhub.com`
-- **Password:** `admin123`
+- **Password:** `iman123!`
 - **Access:** Full platform control, event approval, user management
 
 ### 2️⃣ **Organizer**
@@ -559,7 +559,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email iman.fatima@eventhub.com or create an issue in this repository.
+For support, email imanf4425@gmail.com or create an issue in this repository.
 
 ---
 
